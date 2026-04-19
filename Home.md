@@ -1,4 +1,5 @@
 Welcome to the MK75-Watch wiki!
 
+# Choose your language
 - [[Home [EN] ]] English
-- [[Home [JA] ]] 日本語
+- [[ホーム [JA] ]] 日本語
